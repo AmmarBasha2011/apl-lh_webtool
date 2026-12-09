@@ -1,20 +1,20 @@
 {
-  "name": "lh_webtool",
-  "package": "lh-webtool",
-  "version": "1.0.0",
-  "title": "مكتبة lh_webtool — مكتبة lh_webtool للغة APL للغة APL",
-  "description": "مكتبة lh_webtool للغة APL. كلمات عربية للغة APL تلف حزمة lh_webtool.",
-  "entry": "lh_webtool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lh-webtool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lh_webtool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lh_webtool"
+ "name": "lh_webtool",
+ "package": "lh-webtool",
+ "version": "1.0.0",
+ "title": "مكتبة lh_webtool للغة APL",
+ "description": "مكتبة lh_webtool للغة APL. كلمات عربية للغة APL تلف حزمة lh_webtool.",
+ "entry": "lh_webtool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lh-webtool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lh_webtool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lh_webtool"
 }
